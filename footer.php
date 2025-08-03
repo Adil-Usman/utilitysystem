@@ -27,5 +27,5 @@
   <p style="margin: 6px 0;">
     Always learning, always coding, always growing.
   </p>
-  <p style="color: #888; margin-top: 16px;">&copy; <?php echo date('Y'); ?> Adil Usman | Developer Code: <strong style="color: #4caf50;">C1002</strong></p>
+  <p style="color: #888; margin-top: 16px;">&copy; <?php echo date('Y'); ?> Adil Usman | Developer Code: <strong style="color: #4caf50;">C1003</strong></p>
 </footer>
