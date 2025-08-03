@@ -1,0 +1,45 @@
+body {
+  background: #f9f9f7 url("https://i.imgur.com/vh0WvAG.png") no-repeat center
+    center fixed;
+  background-size: 1200px 800px;
+  min-height: 100vh;
+}
+
+.sidebar {
+  min-width: 220px;
+  max-width: 220px;
+  height: calc(100vh - 56px);
+  position: fixed;
+  top: 56px;
+  left: 0;
+  overflow-y: auto;
+  border-right: 1px solid #1b4d20;
+  z-index: 1000;
+}
+
+.list-group-item {
+  border: none;
+}
+
+.list-group-item:hover,
+.list-group-item.active {
+  background-color: #1b4d20 !important;
+  color: #ffc107 !important;
+}
+
+main {
+  margin-left: 220px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+  .sidebar {
+    position: relative;
+    height: auto;
+    width: 100%;
+    margin-left: 0;
+  }
+  main {
+    margin-left: 0;
+  }
+}
